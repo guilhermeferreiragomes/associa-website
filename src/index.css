@@ -1,0 +1,38 @@
+@import 'tailwindcss';
+
+/* Paleta e letra da marca AssocIA (as mesmas dos mockups da aplicação). */
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+  --color-fundo: #eae8e2;
+  --color-tinta: #1f1f23;
+  --color-mut: #6b6b6b;
+  --color-mut2: #8a8a86;
+  --color-linha: #e3e0d8;
+  --color-verde: #46695a;
+  --color-verde-escuro: #2f5a3a;
+  --color-verde-claro: #e4eee6;
+  --color-verde-medio: #a8c9b0;
+  --color-vermelho: #a3170f;
+  --color-vermelho-claro: #f4dedc;
+  --color-creme: #f5edd8;
+  --color-creme-texto: #6b5420;
+  --color-azul: #5a5f86;
+  --color-lilas: #e3e5f2;
+  --color-dourado: #d4b88e;
+  --color-verde-logo: #2f5136;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white font-sans text-tinta antialiased;
+}
+
+/* Foco visível para quem navega com o teclado. */
+:focus-visible {
+  outline: 2px solid var(--color-verde);
+  outline-offset: 3px;
+}
