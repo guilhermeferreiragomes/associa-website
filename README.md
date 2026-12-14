@@ -4,6 +4,8 @@ Cartão de visita da AssocIA (UC Empreendedorismo e Inovação I, Iscte). É um 
 
 O documento do exercício da aula (site map, CTA principal e copy da homepage) está em [`docs/estrutura-website.md`](docs/estrutura-website.md).
 
+Link: https://guilhermeferreiragomes.github.io/associa-website/
+
 ## Correr no computador
 É preciso ter o Node.js instalado.
 
