@@ -2,20 +2,19 @@
 // Os valores entre [ ] são marcas para substituir antes de publicar (ver README.md).
 
 export const contactos = {
-  email: 'associa@[inserir-dominio].pt',
-  instagram: '@associa',
-  instagramUrl: 'https://www.instagram.com/[inserir-conta]',
-  facebookUrl: 'https://www.facebook.com/[inserir-pagina]',
+  email: 'geral.associa@gmail.com',
+  instagram: '@associa.pt',
+  instagramUrl: 'https://www.instagram.com/associa.pt/',
   local: 'Iscte – Instituto Universitário de Lisboa',
 };
 
 // ID do formulário no Formspree (gratuito). Ex.: 'xyzabcd' em https://formspree.io/f/xyzabcd
 // Enquanto estiver vazio, o formulário não envia e mostra o email de contacto.
-export const formspreeId = '';
+export const formspreeId = 'xvkrrgez';
 
 // Vídeo pitch: link do YouTube (formato embed: https://www.youtube.com/embed/ID).
 // Enquanto estiver vazio, aparece a marca [inserir link].
-export const videoPitchUrl = '';
+export const videoPitchUrl = 'https://www.youtube.com/embed/n33fp2qVgK4';
 
 export const navegacao = [
   { rotulo: 'Funcionalidades', para: '/funcionalidades' },

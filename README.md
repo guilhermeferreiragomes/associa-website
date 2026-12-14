@@ -19,10 +19,10 @@ Todo o texto editável está em [`src/conteudo.js`](src/conteudo.js).
 
 | O quê | Onde | Valor atual |
 |---|---|---|
-| Email | `contactos.email` | `associa@[inserir-dominio].pt` |
-| Instagram | `contactos.instagram` e `contactos.instagramUrl` | `@associa` |
-| Formulário | `formspreeId` | vazio: o formulário mostra o email em vez de enviar |
-| Vídeo pitch | `videoPitchUrl` | vazio: mostra `[inserir link]` |
+| Email | `contactos.email` | `geral.associa@gmail.com` |
+| Instagram | `contactos.instagram` e `contactos.instagramUrl` | `@associa.pt` |
+| Formulário | `formspreeId` | `xvkrrgez` (conta Formspree de geral.associa@gmail.com) |
+| Vídeo pitch | `videoPitchUrl` | `https://www.youtube.com/embed/n33fp2qVgK4` |
 | Notícias | `noticias` | 3 marcos do projeto |
 
 ### Ligar o formulário (Formspree, gratuito)
